@@ -1,0 +1,6 @@
+{
+  "name": "페이로MAX 외국인 결제 통합 솔루션",
+  "description": "알리페이, 위챗페이, DCC, 텍스리펀드, 간편결제, 수기결제 및 외국인 카드결제 통합 단말기 솔루션 전문 브랜드 페이로MAX 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
