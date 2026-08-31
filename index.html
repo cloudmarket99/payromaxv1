@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>법무법인 호경 | 형사·민사·행정 전문 법률상담</title>
+  <meta name="description" content="법무법인 호경은 형사, 민사·행정, 상속·증여·조세, 부동산, 회생·파산, 이혼·상간 사건을 전문적으로 상담하고 대응합니다.">
+  <meta name="keywords" content="법무법인 호경, 형사전문변호사, 민사소송, 이혼상간, 상속증여조세, 부동산, 회생파산, 보이스피싱, 음주운전, 법률상담">
+  <meta property="og:title" content="법무법인 호경 | 확실한 전문성으로 실수없이">
+  <meta property="og:description" content="형사·민사·행정부터 상속, 부동산, 이혼·상간, 회생·파산까지 법무법인 호경이 함께합니다.">
+  <meta property="og:image" content="assets/generated/payromax-hero-payment-bg.png">
+  <link rel="canonical" href="https://www.hokyunglaw.com/">
+  <meta name="robots" content="index, follow">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+  <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'system-ui', 'sans-serif'],
+            mono: ['SFMono-Regular', 'ui-monospace', 'Menlo', 'monospace']
+          },
+          colors: {
+            payro: {
+              bg: 'oklch(98% 0.006 230)',
+              surface: 'oklch(100% 0 0)',
+              fg: 'oklch(21% 0.026 245)',
+              muted: 'oklch(51% 0.024 245)',
+              border: 'oklch(89% 0.010 245)',
+              green: 'oklch(61% 0.165 145)',
+              blue: 'oklch(60% 0.16 220)',
+              navy: 'oklch(24% 0.07 250)'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg: oklch(98% 0.006 230);
+      --surface: oklch(100% 0 0);
+      --fg: oklch(21% 0.026 245);
+      --muted: oklch(51% 0.024 245);
+      --border: oklch(89% 0.010 245);
+      --accent: oklch(61% 0.165 145);
+      --blue: oklch(60% 0.16 220);
+      --navy: oklch(24% 0.07 250);
+      --warn: oklch(72% 0.13 80);
+      --danger: oklch(60% 0.16 28);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 78% 8%, color-mix(in oklch, var(--blue), transparent 86%), transparent 32rem),
+        linear-gradient(180deg, oklch(99% 0.003 230) 0%, var(--bg) 45%, oklch(96% 0.008 230) 100%);
+      color: var(--fg);
+      font-family: Pretendard, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      word-break: keep-all;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      pointer-events: none;
+      opacity: .08;
+      background-image:
+        linear-gradient(90deg, rgba(9, 27, 46, .08) 1px, transparent 1px),
+        linear-gradient(rgba(9, 27, 46, .08) 1px, transparent 1px);
+      background-size: 38px 38px;
+      mask-image: linear-gradient(to bottom, black, transparent 55%);
+    }
+
+    .break-keep-all { word-break: keep-all; overflow-wrap: anywhere; }
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center right;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .hero-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(248, 252, 255, .98) 0%,
+        rgba(248, 252, 255, .92) 34%,
+        rgba(248, 252, 255, .52) 56%,
+        rgba(248, 252, 255, .16) 74%,
+        rgba(248, 252, 255, 0) 100%
+      );
+    }
+    .section-media {
+      position: relative;
+      overflow: hidden;
+      border-radius: 2rem;
+      border: 1px solid color-mix(in oklch, var(--border), var(--blue) 12%);
+      background: white;
+      box-shadow: 0 24px 70px rgba(13, 35, 62, .10);
+      min-height: 260px;
+    }
+    .section-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 260px;
+      object-fit: cover;
+    }
+    .media-caption {
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      border: 1px solid rgba(255,255,255,.48);
+      border-radius: 1.25rem;
+      background: rgba(10, 28, 48, .72);
+      color: white;
+      padding: .85rem 1rem;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass {
+      background: rgba(255, 255, 255, .78);
+      border: 1px solid rgba(255, 255, 255, .74);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.72), 0 24px 60px rgba(13, 35, 62, .10);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .shell-border { border: 1px solid color-mix(in oklch, var(--border), var(--blue) 12%); }
+    .tap { min-height: 48px; }
+    .cta-motion {
+      transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s cubic-bezier(.16,1,.3,1), background .2s ease;
+    }
+    .cta-motion:hover { transform: translateY(-1px) scale(1.02); }
+    .cta-motion:active { transform: scale(.98); }
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1);
+    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    .terminal {
+      background: linear-gradient(145deg, oklch(25% 0.055 250), oklch(16% 0.035 250));
+      box-shadow: 0 38px 90px rgba(22, 52, 79, .26);
+    }
+    .terminal-screen {
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)),
+        radial-gradient(circle at top right, rgba(0, 180, 255, .20), transparent 42%),
+        oklch(18% 0.04 250);
+    }
+    .flow-line {
+      background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--accent), white 12%), transparent);
+      animation: flow 2.8s linear infinite;
+    }
+    @keyframes flow {
+      0% { transform: translateX(-70%); opacity: .2; }
+      45% { opacity: 1; }
+      100% { transform: translateX(70%); opacity: .2; }
+    }
+    .tab-panel[hidden], .faq-answer[hidden] { display: none; }
+    .active-tab {
+      color: white;
+      background: var(--navy);
+      border-color: var(--navy);
+    }
+    .sticky-cta {
+      transform: translateY(120%);
+      transition: transform .5s cubic-bezier(.16,1,.3,1);
+    }
+    .sticky-cta.is-visible { transform: translateY(0); }
+    .feature-blog-scrollbar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .feature-blog-scrollbar::-webkit-scrollbar { display: none; }
+    .feature-blog-line-clamp {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .feature-blog-animate {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: featureBlogFadeUp .72s cubic-bezier(.16, 1, .3, 1) forwards;
+    }
+    @keyframes featureBlogFadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .quote-viewport { height: 580px; overflow: hidden; }
+    .quote-stream { transition: transform .46s cubic-bezier(.16, 1, .3, 1); }
+    .quote-row { height: 58px; min-height: 58px; }
+    .quote-control:focus-visible, .quote-form-field:focus-visible { outline: 3px solid color-mix(in oklch, var(--accent), white 28%); outline-offset: 3px; }
+    .review-stars { color: oklch(76% .14 80); letter-spacing: .08em; }
+    .howto-step:not(:last-child)::after { content: ""; position: absolute; top: 2rem; left: calc(50% + 2rem); width: calc(100% - 4rem); height: 1px; background: color-mix(in oklch, var(--border), var(--blue) 15%); }
+    .case-card img { transition: transform .7s cubic-bezier(.16,1,.3,1); }
+    .case-card:hover img { transform: scale(1.045); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal, .cta-motion, .sticky-cta, .flow-line, .feature-blog-animate, .quote-stream, .case-card img { transition: none; animation: none; opacity: 1; transform: none; }
+      .quote-viewport { height: auto; }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "페이로MAX 외국인 결제 통합 단말기 솔루션",
+      "description": "알리페이, 위챗페이, DCC, 텍스리펀드, 수기결제를 하나의 단말기로 통합 운영하는 외국인 결제 전문 솔루션",
+      "brand": {
+        "@type": "Organization",
+        "name": "페이로 (PAYRO)",
+        "url": "https://www.payro.co.kr",
+        "telephone": "02-777-1003",
+        "email": "payro@payro.co.kr",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "퇴계로 141-7 뉴서울빌딩 1705호",
+          "addressLocality": "중구",
+          "addressRegion": "서울특별시",
+          "addressCountry": "KR"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+      "reviewCount": "12",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "areaServed": "KR"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "알리페이와 위챗페이를 하나의 단말기로 동시에 지원할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 가능합니다. 페이로MAX는 알리페이, 위챗페이, DCC, 텍스리펀드, 수기결제를 하나의 단말기로 통합 운영합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "DCC(자국통화결제)란 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DCC는 해외카드 소지 고객이 자국 통화로 결제 금액을 확인하고 결제할 수 있는 서비스입니다. 페이로MAX 도입 시 DCC 채널 신청부터 설치까지 함께 처리합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전국 설치가 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 전국 설치 및 방문 상담이 가능합니다. 지역에 따른 설치 일정 및 방문 가능 여부는 유선 상담 시 확인합니다."
+          }
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"Review","itemReviewed":{"@type":"Product","name":"페이로MAX 외국인 결제 통합 단말기"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"author":{"@type":"Person","name":"김OO"},"reviewBody":"알리페이와 해외카드 결제를 한 흐름으로 안내할 수 있어 직원 응대가 한결 간결해졌습니다."},{"@type":"Review","itemReviewed":{"@type":"Product","name":"페이로MAX 외국인 결제 통합 단말기"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"author":{"@type":"Person","name":"박OO"},"reviewBody":"설치 전 필요한 결제수단을 함께 점검해 매장 운영에 맞는 구성을 준비할 수 있었습니다."},{"@type":"Review","itemReviewed":{"@type":"Product","name":"페이로MAX 외국인 결제 통합 단말기"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"author":{"@type":"Person","name":"이OO"},"reviewBody":"DCC 안내와 결제 흐름을 직원이 빠르게 익힐 수 있도록 지원받았습니다."},{"@type":"HowTo","name":"페이로MAX 외국인 결제 통합 상담 준비 5단계","description":"매장 환경과 필요한 결제수단을 정리해 외국인 결제 통합 단말기 상담을 준비하는 방법입니다.","totalTime":"P5D","step":[{"@type":"HowToStep","position":1,"name":"매장 환경 정리","text":"업종, 매장 수, 현재 단말기와 설치 희망 지역을 정리합니다."},{"@type":"HowToStep","position":2,"name":"고객 결제수단 확인","text":"해외카드, 알리페이, 위챗페이, DCC 등 필요한 채널을 확인합니다."},{"@type":"HowToStep","position":3,"name":"상담 요청","text":"매장 상황과 연락처를 남기고 맞춤 상담을 요청합니다."},{"@type":"HowToStep","position":4,"name":"설치 일정 협의","text":"현장 환경 확인 후 설치 및 테스트 일정을 조율합니다."},{"@type":"HowToStep","position":5,"name":"개시 후 관리","text":"직원 안내와 결제 테스트를 마친 뒤 운영 지원을 받습니다."}]}]}
+  </script>
+</head>
+<body>
+  <header class="fixed top-0 inset-x-0 z-40 px-4 pt-4">
+    <nav class="glass mx-auto flex max-w-7xl items-center justify-between rounded-2xl px-4 py-3 lg:px-5" aria-label="주요 탐색">
+      <a href="#top" class="flex items-center gap-3" aria-label="페이로MAX 홈">
+        <img src="assets/brand/payro_logo-1.png" alt="Payro" class="h-8 w-auto">
+        <span class="hidden border-l border-payro-border pl-3 text-sm font-semibold text-payro-navy sm:inline">PAYRO MAX</span>
+      </a>
+      <div class="hidden items-center gap-6 text-sm font-semibold text-payro-muted lg:flex">
+        <a href="#solution" class="hover:text-payro-navy">솔루션</a>
+        <a href="#industry" class="hover:text-payro-navy">업종별 활용</a>
+        <a href="#process" class="hover:text-payro-navy">도입 절차</a>
+        <a href="#compare" class="hover:text-payro-navy">비교</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="tel:027771003" class="tap cta-motion hidden items-center gap-2 rounded-xl border border-payro-border bg-white px-4 py-3 text-sm font-bold text-payro-navy sm:flex">
+          <iconify-icon icon="solar:phone-calling-linear" aria-hidden="true"></iconify-icon>
+          02-777-1003
+        </a>
+        <a href="#contact" class="tap cta-motion inline-flex items-center gap-2 rounded-xl bg-payro-green px-4 py-3 text-sm font-bold text-white shadow-[0_18px_36px_rgba(48,160,64,.22)]">
+          도입 문의
+          <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="relative flex min-h-[100dvh] items-center px-4 pb-20 pt-32 sm:px-6 lg:px-8">
+      <div class="hero-photo" aria-hidden="true">
+        <img src="assets/generated/payromax-hero-payment-bg.png" alt="">
+      </div>
+      <div class="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.04fr_.96fr]">
+        <div class="reveal">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-payro-border bg-white/80 px-3 py-2 text-sm font-bold text-payro-navy shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-payro-green"></span>
+            알리페이 · 위챗페이 · DCC · 텍스리펀드 통합
+          </div>
+          <h1 class="break-keep-all text-4xl font-black leading-snug tracking-tight text-payro-fg md:text-6xl lg:text-7xl">
+            외국인 매출을 잡는<br class="hidden md:block">
+            통합 결제 단말기
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-relaxed text-payro-muted md:text-xl">
+            외국인 결제 페이로MAX는 알리페이, 위챗페이, DCC, 텍스리펀드, 수기결제까지 하나의 운영 흐름으로 제공하는 외국인 카드결제 단말기 전문 서비스입니다.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#contact" class="tap cta-motion inline-flex items-center justify-center gap-2 rounded-2xl bg-payro-green px-8 py-4 text-lg font-black text-white shadow-[0_24px_50px_rgba(48,160,64,.24)]">
+              지금 도입 문의하기
+              <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
+            </a>
+            <a href="#solution" class="tap cta-motion inline-flex items-center justify-center gap-2 rounded-2xl border border-payro-border bg-white px-8 py-4 text-lg font-black text-payro-navy">
+              솔루션 살펴보기
+              <iconify-icon icon="solar:card-transfer-linear" aria-hidden="true"></iconify-icon>
+            </a>
+          </div>
+          <div class="mt-8 grid max-w-xl grid-cols-1 gap-3 text-sm font-semibold text-payro-muted sm:grid-cols-3">
+            <span class="flex items-center gap-2"><iconify-icon icon="solar:map-point-linear" aria-hidden="true"></iconify-icon>전국 설치 상담</span>
+            <span class="flex items-center gap-2"><iconify-icon icon="solar:shop-linear" aria-hidden="true"></iconify-icon>업종별 맞춤 설계</span>
+            <span class="flex items-center gap-2"><iconify-icon icon="solar:shield-check-linear" aria-hidden="true"></iconify-icon>설치 후 AS 관리</span>
+          </div>
+        </div>
+
+        <div class="reveal relative">
+          <div class="absolute -left-6 top-10 hidden h-40 w-40 rounded-full bg-payro-green/10 blur-3xl lg:block"></div>
+          <div class="terminal relative mx-auto max-w-[520px] rounded-[2.25rem] p-4 text-white">
+            <div class="terminal-screen rounded-[1.75rem] p-5">
+              <div class="mb-5 flex items-center justify-between">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-[.28em] text-white/45">PAYRO MAX</p>
+                  <p class="mt-1 text-lg font-black">통합 결제 대기</p>
+                </div>
+                <div class="rounded-full bg-payro-green/[.20] px-3 py-1 text-xs font-bold text-payro-green">ONLINE</div>
+              </div>
+              <div class="space-y-3">
+                <div class="rounded-2xl border border-white/10 bg-white/[.08] p-4">
+                  <div class="flex items-center justify-between">
+                    <span class="text-sm text-white/55">결제 금액</span>
+                    <span class="font-mono text-3xl font-black">₩428,000</span>
+                  </div>
+                  <div class="mt-4 rounded-xl bg-white/10 p-3">
+                    <div class="flex items-center justify-between text-sm">
+                      <span class="text-white/55">DCC 표시</span>
+                      <span class="font-mono font-bold">$310.84</span>
+                    </div>
+                    <div class="mt-2 h-2 overflow-hidden rounded-full bg-white/10">
+                      <div class="flow-line h-full w-2/3"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="rounded-2xl border border-white/10 bg-white/[.08] p-4">
+                    <iconify-icon icon="solar:qr-code-linear" class="text-2xl text-payro-green" aria-hidden="true"></iconify-icon>
+                    <p class="mt-2 text-sm font-bold">QR 간편결제</p>
+                    <p class="text-xs text-white/45">Alipay · WeChat Pay</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/10 bg-white/[.08] p-4">
+                    <iconify-icon icon="solar:bill-check-linear" class="text-2xl text-[#55cdff]" aria-hidden="true"></iconify-icon>
+                    <p class="mt-2 text-sm font-bold">텍스리펀드</p>
+                    <p class="text-xs text-white/45">현장 신청 처리</p>
+                  </div>
+                </div>
+                <div class="rounded-2xl border border-payro-green/[.30] bg-payro-green/[.15] p-4">
+                  <div class="flex items-center justify-between gap-3">
+                    <div>
+                      <p class="text-xs font-bold text-payro-green">APPROVED</p>
+                      <p class="font-black">외국인 결제 승인 완료</p>
+                    </div>
+                    <iconify-icon icon="solar:check-circle-bold" class="text-4xl text-payro-green" aria-hidden="true"></iconify-icon>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live-inquiries" class="bg-white px-4 py-20 sm:px-6 lg:px-8" data-od-id="live-inquiries">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal max-w-3xl">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue" data-od-id="live-inquiries-kicker">Live inquiries</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl" data-od-id="live-inquiries-heading">지금 접수되는 매장별 결제 상담</h2>
+          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-payro-muted">업종과 설치 환경에 맞춰 필요한 결제수단을 먼저 확인하고 상담을 준비합니다.</p>
+        </div>
+        <div class="mt-10 grid gap-7 lg:grid-cols-[1.2fr_.8fr]">
+          <div class="reveal overflow-hidden rounded-[2rem] border border-payro-border bg-payro-bg p-4 md:p-5">
+            <div class="mb-4 flex items-center justify-between gap-4">
+              <p class="text-sm font-black text-payro-navy">최근 견적 문의 <span class="text-payro-green">20건</span></p>
+              <div class="flex items-center gap-2" aria-label="문의 목록 제어">
+                <button id="quotePause" class="quote-control tap inline-flex items-center justify-center rounded-xl border border-payro-border bg-white px-3 text-payro-navy" type="button" aria-label="문의 목록 일시정지" aria-pressed="false" data-od-id="quote-pause"><iconify-icon icon="solar:pause-circle-linear" class="text-xl" aria-hidden="true"></iconify-icon></button>
+                <button id="quotePlay" class="quote-control tap inline-flex items-center justify-center rounded-xl border border-payro-border bg-white px-3 text-payro-navy" type="button" aria-label="문의 목록 재생" aria-pressed="true" data-od-id="quote-play"><iconify-icon icon="solar:play-circle-linear" class="text-xl" aria-hidden="true"></iconify-icon></button>
+              </div>
+            </div>
+            <div class="grid grid-cols-[92px_86px_minmax(0,1fr)_88px] gap-3 border-b border-payro-border px-3 pb-3 text-xs font-black tracking-[.03em] text-payro-muted sm:grid-cols-[118px_102px_minmax(0,1fr)_100px]">
+              <span>접수 일시</span><span>문의 유형</span><span>견적 문의 제목</span><span class="text-right">상태</span>
+            </div>
+            <div class="quote-viewport mt-1" aria-live="polite"><div id="quoteStream" class="quote-stream"></div></div>
+          </div>
+          <form id="quickQuoteForm" class="reveal rounded-[2rem] bg-payro-navy p-6 text-white md:p-7" novalidate data-od-id="quick-quote-form">
+            <p class="text-sm font-black uppercase tracking-[.22em] text-payro-green">Quick quote</p>
+            <h3 class="mt-3 text-2xl font-black leading-snug">접수 문의를 남겨주세요.</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/65">필수 항목을 남기면 업종에 맞는 상담 내용을 빠르게 확인할 수 있습니다.</p>
+            <div class="mt-6 grid gap-4">
+              <label class="text-sm font-bold">업체명 <input class="quote-form-field mt-2 w-full rounded-xl border border-white/15 bg-white/[.08] px-4 py-3 text-white placeholder:text-white/40" name="company" placeholder="예: 강남 OO산업"></label>
+              <label class="text-sm font-bold">문의 유형 <select class="quote-form-field mt-2 w-full rounded-xl border border-white/15 bg-white/[.08] px-4 py-3 text-white" name="inquiryType"><option value="" class="text-payro-fg">선택하세요</option><option class="text-payro-fg">신규 설치</option><option class="text-payro-fg">결제수단 추가</option><option class="text-payro-fg">교체 상담</option></select></label>
+              <label class="text-sm font-bold">연락처 <input class="quote-form-field mt-2 w-full rounded-xl border border-white/15 bg-white/[.08] px-4 py-3 text-white placeholder:text-white/40" name="phone" type="tel" placeholder="010-0000-0000"></label>
+              <label class="flex items-start gap-3 text-sm text-white/70"><input name="consent" type="checkbox" class="mt-1 h-4 w-4 accent-[var(--accent)]"><span>개인정보 수집 및 상담 연락에 동의합니다.</span></label>
+              <p id="quickQuoteStatus" class="hidden rounded-xl border px-4 py-3 text-sm font-bold" role="status"></p>
+              <button type="submit" class="tap cta-motion rounded-xl bg-payro-green px-5 py-3 font-black text-white" data-od-id="quick-quote-submit">접수 내용 확인</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="customer-reviews" class="px-4 py-20 sm:px-6 lg:px-8" data-od-id="customer-reviews">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal flex max-w-4xl flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div><p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Customer reviews</p><h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">설치 유형별 이용 후기</h2></div>
+          <p class="max-w-md text-sm leading-relaxed text-payro-muted">도입 상담과 설치 흐름을 경험한 매장 운영자의 피드백을 설치 유형별로 정리했습니다.</p>
+        </div>
+        <div id="reviewGrid" class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-od-id="review-grid"></div>
+      </div>
+    </section>
+
+    <section id="how-to-prepare" class="bg-white px-4 py-20 sm:px-6 lg:px-8" data-od-id="howto-section">
+      <div class="mx-auto max-w-7xl rounded-[2rem] border border-payro-border bg-payro-bg p-6 md:p-10">
+        <div class="reveal max-w-3xl"><p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">How to prepare</p><h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">상담을 빠르게 준비하는 5단계</h2><p class="mt-4 text-lg leading-relaxed text-payro-muted">매장 환경과 고객 결제수단을 미리 정리하면 설치 상담부터 현장 테스트까지 훨씬 명확해집니다.</p></div>
+        <ol id="howtoSteps" class="mt-10 grid gap-5 md:grid-cols-5" data-od-id="howto-steps"></ol>
+      </div>
+    </section>
+
+    <section id="success-cases" class="px-4 py-20 sm:px-6 lg:px-8" data-od-id="success-cases">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal max-w-3xl"><p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Success cases</p><h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">현장에 맞춘 결제 운영 개선 사례</h2><p class="mt-4 text-lg leading-relaxed text-payro-muted">개별 매장 환경에서 불편했던 결제 흐름을 통합 단말기와 운영 지원으로 바꾼 사례입니다.</p></div>
+        <div id="caseGrid" class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-od-id="success-case-grid"></div>
+      </div>
+    </section>
+
+    <section id="metrics" class="px-4 py-10 sm:px-6 lg:px-8">
+      <div class="reveal mx-auto max-w-7xl rounded-[2rem] bg-payro-navy p-5 text-white shadow-[0_30px_80px_rgba(18,35,65,.20)] md:p-8">
+        <div class="grid gap-4 md:grid-cols-4">
+          <div class="rounded-3xl bg-white/[.08] p-6">
+            <p class="font-mono text-4xl font-black">+48%</p>
+            <p class="mt-2 text-sm font-semibold text-white/65">도입 4주 후 외국인 결제 매출 증가</p>
+          </div>
+          <div class="rounded-3xl bg-white/[.08] p-6">
+            <p class="font-mono text-4xl font-black">+91%</p>
+            <p class="mt-2 text-sm font-semibold text-white/65">도입 12주 후 외국인 결제 매출 증가</p>
+          </div>
+          <div class="rounded-3xl bg-white/[.08] p-6">
+            <p class="font-mono text-4xl font-black">6+</p>
+            <p class="mt-2 text-sm font-semibold text-white/65">지원 결제 채널 수</p>
+          </div>
+          <div class="rounded-3xl bg-payro-green p-6 text-payro-navy">
+            <p class="font-mono text-4xl font-black">1:1</p>
+            <p class="mt-2 text-sm font-black">업종·지역별 맞춤 설치 상담</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pain" class="px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal max-w-3xl">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Payment drop-off</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">외국인 고객은 늘었는데, 왜 결제가 어려울까요?</h2>
+        </div>
+        <div class="mt-10 grid gap-4 lg:grid-cols-[.8fr_1.2fr]">
+          <div class="reveal rounded-[2rem] border border-payro-border bg-white p-4">
+            <div class="section-media mb-5 aspect-[4/3] shadow-none">
+              <img src="assets/generated/payromax-pain-checkout-bottleneck.png" alt="여러 결제기기 때문에 계산대 응대가 복잡해진 매장 상황" loading="lazy">
+              <div class="media-caption">
+                <span class="text-sm font-black">운영 흐름이 복잡할수록 결제 이탈이 커집니다.</span>
+              </div>
+            </div>
+            <p class="text-lg font-bold leading-relaxed text-payro-muted">
+              외국인 방문객이 증가하면서 많은 매장이 결제 이탈로 매출 기회를 놓치고 있습니다. 문제는 단말기 수가 아니라 운영 흐름입니다.
+            </p>
+            <a href="#solution" class="mt-8 inline-flex items-center gap-2 text-base font-black text-payro-green">
+              통합 방식 보기
+              <iconify-icon icon="solar:arrow-right-linear" aria-hidden="true"></iconify-icon>
+            </a>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <article class="reveal rounded-[2rem] border border-payro-border bg-white p-6">
+              <span class="font-mono text-sm font-black text-payro-green">01</span>
+              <h3 class="mt-3 text-xl font-black">결제수단별 별도 대응</h3>
+              <p class="mt-3 text-sm leading-relaxed text-payro-muted">알리페이, 위챗페이, 해외카드, DCC마다 다른 기기와 계약이 필요해 직원 동선이 복잡해집니다.</p>
+            </article>
+            <article class="reveal rounded-[2rem] border border-payro-border bg-white p-6">
+              <span class="font-mono text-sm font-black text-payro-green">02</span>
+              <h3 class="mt-3 text-xl font-black">DCC 안내 부족</h3>
+              <p class="mt-3 text-sm leading-relaxed text-payro-muted">해외카드 고객이 자국 통화로 금액을 확인하지 못하면 결제 신뢰가 낮아집니다.</p>
+            </article>
+            <article class="reveal rounded-[2rem] border border-payro-border bg-white p-6">
+              <span class="font-mono text-sm font-black text-payro-green">03</span>
+              <h3 class="mt-3 text-xl font-black">응대 시간 증가</h3>
+              <p class="mt-3 text-sm leading-relaxed text-payro-muted">언어 장벽과 결제 절차 설명이 길어지며 피크 타임 대기열이 늘어납니다.</p>
+            </article>
+            <article class="reveal rounded-[2rem] border border-payro-border bg-white p-6">
+              <span class="font-mono text-sm font-black text-payro-green">04</span>
+              <h3 class="mt-3 text-xl font-black">구매 포기</h3>
+              <p class="mt-3 text-sm leading-relaxed text-payro-muted">고객이 익숙한 결제 방법을 찾지 못하면 구매를 포기하거나 다른 매장으로 이동합니다.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="bg-white px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[.94fr_1.06fr]">
+        <div class="reveal">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Integrated terminal</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">외국인 결제 채널을 하나의 단말기와 운영 흐름으로 통합합니다.</h2>
+          <p class="mt-5 text-lg leading-relaxed text-payro-muted">
+            페이로MAX는 단순 카드 단말기가 아니라, 외국인 방문 매장에 필요한 결제 채널을 신청, 설치, 개시, 사후관리까지 한 창구로 묶는 매장용 결제 솔루션입니다.
+          </p>
+        </div>
+        <div class="reveal space-y-5 rounded-[2rem] border border-payro-border bg-payro-bg p-4 md:p-6">
+          <div class="section-media aspect-[4/3] shadow-none">
+            <img src="assets/generated/payromax-solution-terminal.png" alt="QR 결제, 카드 결제, DCC, 텍스리펀드를 하나로 처리하는 통합 단말기" loading="lazy">
+            <div class="media-caption">
+              <span class="text-sm font-black">하나의 단말기에서 QR, 카드, DCC, 환급 흐름을 통합합니다.</span>
+            </div>
+          </div>
+          <div class="grid gap-3 md:grid-cols-2">
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <iconify-icon icon="solar:qr-code-linear" class="text-3xl text-payro-green" aria-hidden="true"></iconify-icon>
+              <h3 class="mt-3 font-black">알리페이</h3>
+              <p class="mt-2 text-sm leading-relaxed text-payro-muted">중국 관광객 필수 모바일 QR 결제. K뷰티샵, 면세점, 백화점에 적합합니다.</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <iconify-icon icon="solar:chat-square-like-linear" class="text-3xl text-payro-green" aria-hidden="true"></iconify-icon>
+              <h3 class="mt-3 font-black">위챗페이</h3>
+              <p class="mt-2 text-sm leading-relaxed text-payro-muted">WeChat 기반 QR 결제. 리테일, 호텔, F&B, 스파에서 빠르게 수납합니다.</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <iconify-icon icon="solar:card-2-linear" class="text-3xl text-payro-blue" aria-hidden="true"></iconify-icon>
+              <h3 class="mt-3 font-black">DCC 자국통화결제</h3>
+              <p class="mt-2 text-sm leading-relaxed text-payro-muted">해외카드 고객이 USD, EUR, JPY 등 자국 통화로 결제 금액을 확인합니다.</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <iconify-icon icon="solar:receipt-linear" class="text-3xl text-payro-blue" aria-hidden="true"></iconify-icon>
+              <h3 class="mt-3 font-black">텍스리펀드</h3>
+              <p class="mt-2 text-sm leading-relaxed text-payro-muted">외국인 관광객 부가가치세 환급 신청을 구매 현장에서 처리합니다.</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm md:col-span-2">
+              <iconify-icon icon="solar:keyboard-linear" class="text-3xl text-payro-navy" aria-hidden="true"></iconify-icon>
+              <h3 class="mt-3 font-black">수기결제</h3>
+              <p class="mt-2 text-sm leading-relaxed text-payro-muted">전화 및 온라인 예약·주문을 카드번호 입력으로 처리해 호텔, 골프장, 클리닉 고액 결제에 대응합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="industry" class="px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+          <div>
+            <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Industry fit</p>
+            <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">내 매장 업종에 맞는 외국인 결제 설계</h2>
+          </div>
+          <p class="max-w-xl text-lg leading-relaxed text-payro-muted">업종과 지역 특성에 맞춰 필요한 채널만 선택하고, 카운터 구조와 직원 응대 흐름까지 함께 정리합니다.</p>
+        </div>
+        <div class="reveal section-media mt-10 aspect-[16/7]">
+          <img src="assets/generated/payromax-industry-usecases.png" alt="호텔, 병원, K뷰티, F&B, 리테일 매장에서 통합 결제 단말기를 사용하는 장면" loading="lazy">
+          <div class="media-caption">
+            <span class="text-sm font-black">호텔부터 K뷰티와 F&B까지, 업종별 결제 흐름에 맞춰 설계합니다.</span>
+          </div>
+        </div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-[280px_1fr]">
+          <div class="reveal grid gap-2 sm:grid-cols-3 lg:grid-cols-1" role="tablist" aria-label="업종 선택">
+            <button class="industry-tab active-tab tap rounded-2xl border border-payro-border px-4 py-3 text-left text-sm font-black" data-tab="hotel" role="tab" aria-selected="true">호텔 · 숙박</button>
+            <button class="industry-tab tap rounded-2xl border border-payro-border bg-white px-4 py-3 text-left text-sm font-black text-payro-muted" data-tab="clinic" role="tab" aria-selected="false">병원 · 클리닉</button>
+            <button class="industry-tab tap rounded-2xl border border-payro-border bg-white px-4 py-3 text-left text-sm font-black text-payro-muted" data-tab="beauty" role="tab" aria-selected="false">K뷰티 · 리테일</button>
+            <button class="industry-tab tap rounded-2xl border border-payro-border bg-white px-4 py-3 text-left text-sm font-black text-payro-muted" data-tab="fnb" role="tab" aria-selected="false">F&B · 레스토랑</button>
+            <button class="industry-tab tap rounded-2xl border border-payro-border bg-white px-4 py-3 text-left text-sm font-black text-payro-muted" data-tab="dutyfree" role="tab" aria-selected="false">면세점 · 백화점</button>
+            <button class="industry-tab tap rounded-2xl border border-payro-border bg-white px-4 py-3 text-left text-sm font-black text-payro-muted" data-tab="popup" role="tab" aria-selected="false">팝업스토어</button>
+          </div>
+          <div class="reveal rounded-[2rem] bg-white p-6 shadow-[0_24px_70px_rgba(13,35,62,.10)] md:p-8">
+            <article class="tab-panel" data-panel="hotel" role="tabpanel">
+              <p class="text-sm font-black text-payro-green">주요 니즈: 체크인·체크아웃 해외카드 결제, DCC 안내, 간편결제 동시 지원</p>
+              <h3 class="mt-3 text-3xl font-black">프런트 결제 대기 시간을 줄입니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>해외카드, DCC, 알리페이·위챗페이 통합 지원</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>프런트 데스크 결제 응대 간소화</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>장기 숙박 고액 결제 처리 안정성</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>해외 투숙객 만족도 상승</li>
+              </ul>
+            </article>
+            <article class="tab-panel" data-panel="clinic" role="tabpanel" hidden>
+              <p class="text-sm font-black text-payro-green">주요 니즈: 성형외과·피부과·한의원 등 고액 외국인 환자 결제 대응</p>
+              <h3 class="mt-3 text-3xl font-black">진료 후 수납과 예약 결제를 안정화합니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>수기결제로 비대면 예약 결제 처리</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>DCC 적용으로 자국통화 결제 가능</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>고액 결제 안정성 확보</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>외국인 환자 결제 이탈 방지</li>
+              </ul>
+            </article>
+            <article class="tab-panel" data-panel="beauty" role="tabpanel" hidden>
+              <p class="text-sm font-black text-payro-green">주요 니즈: 중국·동남아 관광객 QR 결제, 텍스리펀드 연계</p>
+              <h3 class="mt-3 text-3xl font-black">관광객이 익숙한 방식으로 바로 결제합니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>알리페이·위챗페이 QR 결제 즉시 수납</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>텍스리펀드 현장 처리</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>직원 안내 부담 감소</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>중국 관광객 결제 완료율 상승</li>
+              </ul>
+            </article>
+            <article class="tab-panel" data-panel="fnb" role="tabpanel" hidden>
+              <p class="text-sm font-black text-payro-green">주요 니즈: 테이블 회전 속도, 빠른 승인, 다양한 결제수단 동시 대응</p>
+              <h3 class="mt-3 text-3xl font-black">피크 타임의 결제 줄을 짧게 만듭니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>빠른 승인 처리로 회전율 향상</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>QR 결제로 직원 동선 최소화</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>단일 단말기로 다국적 고객 결제 처리</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>외국인 손님 대기 시간 감소</li>
+              </ul>
+            </article>
+            <article class="tab-panel" data-panel="dutyfree" role="tabpanel" hidden>
+              <p class="text-sm font-black text-payro-green">주요 니즈: 고액 구매 DCC, 텍스리펀드, 알리페이·위챗 동시 대응</p>
+              <h3 class="mt-3 text-3xl font-black">고액 쇼핑의 결제 이탈을 낮춥니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>알리페이·위챗페이·DCC 올인원 처리</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>텍스리펀드 구매 현장 처리</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>복수 계산대 통합 운영 가능</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>외국인 고객 구매 경험 개선</li>
+              </ul>
+            </article>
+            <article class="tab-panel" data-panel="popup" role="tabpanel" hidden>
+              <p class="text-sm font-black text-payro-green">주요 니즈: 짧은 운영 기간, 빠른 설치, 필요한 결제수단만 선택</p>
+              <h3 class="mt-3 text-3xl font-black">단기 매장도 외국인 결제를 놓치지 않습니다.</h3>
+              <ul class="mt-6 grid gap-3 text-payro-muted md:grid-cols-2">
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>단기 운영에 맞춘 설치 프로세스</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>필요 결제수단만 선택 적용</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>팝업 종료 후 이전·재설치 지원</li>
+                <li class="flex gap-3"><iconify-icon icon="solar:check-circle-linear" class="mt-1 text-payro-green" aria-hidden="true"></iconify-icon>단기 매장 결제 완료율 확보</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="bg-payro-navy px-4 py-20 text-white sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal max-w-3xl">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-green">One-stop rollout</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">도입은 5단계로 끝까지 관리됩니다.</h2>
+          <p class="mt-5 text-lg leading-relaxed text-white/65">유선 상담부터 방문 상담, 계약 안내, 설치 개시, AS 관리까지 한 창구에서 이어집니다.</p>
+        </div>
+        <div class="reveal section-media mt-10 aspect-[16/6] border-white/10 bg-white/[.06]">
+          <img src="assets/generated/payromax-process-installation.png" alt="페이로MAX 결제 단말기를 매장에 설치하고 테스트하는 상담 장면" loading="lazy">
+          <div class="media-caption">
+            <span class="text-sm font-black">상담, 설치, 테스트, 교육, 사후관리까지 한 팀이 이어서 관리합니다.</span>
+          </div>
+        </div>
+        <div class="mt-10 grid gap-4 md:grid-cols-5">
+          <div class="reveal rounded-3xl border border-white/10 bg-white/[.08] p-5">
+            <p class="font-mono text-sm font-black text-payro-green">STEP 01</p>
+            <h3 class="mt-3 text-xl font-black">유선 상담</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/60">업종, 지역, 필요 결제수단 범위를 10~20분 안에 확인합니다.</p>
+          </div>
+          <div class="reveal rounded-3xl border border-white/10 bg-white/[.08] p-5">
+            <p class="font-mono text-sm font-black text-payro-green">STEP 02</p>
+            <h3 class="mt-3 text-xl font-black">방문 상담</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/60">매장 환경, 카운터 구조, 외국인 고객 결제 패턴을 확인합니다.</p>
+          </div>
+          <div class="reveal rounded-3xl border border-white/10 bg-white/[.08] p-5">
+            <p class="font-mono text-sm font-black text-payro-green">STEP 03</p>
+            <h3 class="mt-3 text-xl font-black">계약 안내</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/60">결제 채널 범위와 운영 조건, 정산 방식을 명확히 정리합니다.</p>
+          </div>
+          <div class="reveal rounded-3xl border border-payro-green/[.30] bg-payro-green/[.15] p-5">
+            <p class="font-mono text-sm font-black text-payro-green">STEP 04</p>
+            <h3 class="mt-3 text-xl font-black">설치 개시</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/70">현장 설치, 채널별 테스트, 직원 교육, 실 결제 확인을 진행합니다.</p>
+          </div>
+          <div class="reveal rounded-3xl border border-white/10 bg-white/[.08] p-5">
+            <p class="font-mono text-sm font-black text-payro-green">STEP 05</p>
+            <h3 class="mt-3 text-xl font-black">AS 관리</h3>
+            <p class="mt-3 text-sm leading-relaxed text-white/60">결제 오류 대응, 정책 변경 업데이트, 추가 채널 상담을 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal max-w-3xl">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Compare</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">외국인 결제수단은 비교 후 결정하세요.</h2>
+        </div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-[.8fr_1.2fr]">
+          <div class="reveal section-media aspect-[4/3]">
+            <img src="assets/generated/payromax-compare-integrated.png" alt="여러 개의 결제기기를 하나의 통합 단말기로 정리하는 비교 이미지" loading="lazy">
+            <div class="media-caption">
+              <span class="text-sm font-black">개별 기기 운영을 하나의 단말기 흐름으로 줄입니다.</span>
+            </div>
+          </div>
+        <div class="reveal overflow-hidden rounded-[2rem] border border-payro-border bg-white shadow-sm">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[780px] text-left">
+              <thead class="bg-payro-bg text-sm text-payro-muted">
+                <tr>
+                  <th class="px-5 py-4 font-black">비교 항목</th>
+                  <th class="px-5 py-4 font-black text-payro-green">페이로MAX</th>
+                  <th class="px-5 py-4 font-black">일반 카드단말기</th>
+                  <th class="px-5 py-4 font-black">개별 간편결제 앱</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-payro-border text-sm">
+                <tr><td class="px-5 py-4 font-bold">알리페이·위챗페이</td><td class="px-5 py-4 font-black text-payro-green">통합 지원</td><td class="px-5 py-4 text-payro-muted">미지원</td><td class="px-5 py-4 text-payro-muted">개별 앱</td></tr>
+                <tr><td class="px-5 py-4 font-bold">DCC 자국통화결제</td><td class="px-5 py-4 font-black text-payro-green">지원</td><td class="px-5 py-4 text-payro-muted">미지원</td><td class="px-5 py-4 text-payro-muted">미지원</td></tr>
+                <tr><td class="px-5 py-4 font-bold">텍스리펀드 연계</td><td class="px-5 py-4 font-black text-payro-green">지원</td><td class="px-5 py-4 text-payro-muted">미지원</td><td class="px-5 py-4 text-payro-muted">미지원</td></tr>
+                <tr><td class="px-5 py-4 font-bold">수기결제</td><td class="px-5 py-4 font-black text-payro-green">지원</td><td class="px-5 py-4 text-payro-muted">일부 지원</td><td class="px-5 py-4 text-payro-muted">미지원</td></tr>
+                <tr><td class="px-5 py-4 font-bold">1:1 설치 상담</td><td class="px-5 py-4 font-black text-payro-green">업종별 맞춤</td><td class="px-5 py-4 text-payro-muted">기본 제공</td><td class="px-5 py-4 text-payro-muted">자가 설치</td></tr>
+                <tr><td class="px-5 py-4 font-bold">사후관리</td><td class="px-5 py-4 font-black text-payro-green">지속 관리</td><td class="px-5 py-4 text-payro-muted">제한적</td><td class="px-5 py-4 text-payro-muted">없음</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.8fr_1.2fr]">
+        <div class="reveal">
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-blue">Reviews and FAQ</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">도입 매장이 말하는 변화</h2>
+          <p class="mt-5 text-lg leading-relaxed text-payro-muted">도입 상담과 설치 환경에서 확인된 결제 운영의 변화를 정리했습니다.</p>
+          <div class="section-media mt-8 aspect-[4/3]">
+            <img src="assets/generated/payromax-reviews-success.png" alt="매장 운영자가 외국인 결제 완료 후 영수증과 단말기를 확인하는 모습" loading="lazy">
+            <div class="media-caption">
+              <span class="text-sm font-black">결제 경험이 안정되면 직원 응대와 고객 만족이 함께 개선됩니다.</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid gap-4">
+          <blockquote class="reveal rounded-[2rem] border border-payro-border bg-payro-bg p-6">
+            <p class="text-lg font-bold leading-relaxed">“알리페이와 위챗페이를 한 단말기로 받을 수 있어 직원 안내가 간단해졌습니다.”</p>
+            <footer class="mt-4 text-sm font-black text-payro-muted">K뷰티샵 운영자</footer>
+          </blockquote>
+          <blockquote class="reveal rounded-[2rem] border border-payro-border bg-white p-6">
+            <p class="text-lg font-bold leading-relaxed">“해외카드 고객에게 자국통화결제를 안내할 수 있어 결제 과정이 부드러워졌어요.”</p>
+            <footer class="mt-4 text-sm font-black text-payro-muted">백화점 명품관 담당자</footer>
+          </blockquote>
+          <blockquote class="reveal rounded-[2rem] border border-payro-border bg-payro-bg p-6">
+            <p class="text-lg font-bold leading-relaxed">“설치 후 문의와 업데이트까지 지원되어 운영 중에도 안심할 수 있었습니다.”</p>
+            <footer class="mt-4 text-sm font-black text-payro-muted">스파·클리닉 원장</footer>
+          </blockquote>
+        </div>
+      </div>
+      <div class="reveal mx-auto mt-14 max-w-4xl">
+        <div class="space-y-3">
+          <div class="faq-item rounded-2xl border border-payro-border bg-payro-bg">
+            <button class="faq-button tap flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-black" aria-expanded="false">
+              알리페이와 위챗페이를 하나의 단말기로 동시에 지원할 수 있나요?
+              <iconify-icon icon="solar:alt-arrow-down-linear" aria-hidden="true"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-5 text-payro-muted" hidden>네, 가능합니다. 페이로MAX는 알리페이, 위챗페이, DCC, 텍스리펀드, 수기결제를 하나의 단말기로 통합 운영합니다.</div>
+          </div>
+          <div class="faq-item rounded-2xl border border-payro-border bg-payro-bg">
+            <button class="faq-button tap flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-black" aria-expanded="false">
+              설치까지 얼마나 걸리나요?
+              <iconify-icon icon="solar:alt-arrow-down-linear" aria-hidden="true"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-5 text-payro-muted" hidden>매장 상황에 따라 다르지만 유선 상담, 방문 상담, 계약 안내, 설치 개시의 순서로 빠른 일정 협의를 진행합니다.</div>
+          </div>
+          <div class="faq-item rounded-2xl border border-payro-border bg-payro-bg">
+            <button class="faq-button tap flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-black" aria-expanded="false">
+              팝업스토어처럼 단기 운영 매장도 도입할 수 있나요?
+              <iconify-icon icon="solar:alt-arrow-down-linear" aria-hidden="true"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-5 text-payro-muted" hidden>네, 가능합니다. 필요한 결제수단만 선택해 빠르게 세팅하고, 운영 종료 후 이전 또는 반납도 유연하게 지원합니다.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="feature-blogs-root" aria-label="Feature blogs"></section>
+
+    <section id="contact" class="px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.9fr_1.1fr]">
+        <div class="reveal rounded-[2rem] bg-payro-navy p-5 text-white md:p-7">
+          <div class="section-media mb-6 aspect-[4/3] border-white/10 shadow-none">
+            <img src="assets/generated/payromax-contact-consulting.png" alt="페이로MAX 상담원이 매장 운영자와 통합 결제 단말기 도입을 상담하는 장면" loading="lazy">
+          </div>
+          <p class="text-sm font-black uppercase tracking-[.22em] text-payro-green">Contact</p>
+          <h2 class="mt-3 break-keep-all text-3xl font-black leading-snug tracking-tight md:text-5xl">외국인 결제 통합 솔루션, 지금 문의하세요.</h2>
+          <p class="mt-5 text-lg leading-relaxed text-white/65">업종과 지역에 맞춘 1:1 상담으로 필요한 결제채널을 정확히 세팅해 드립니다.</p>
+          <div class="mt-8 grid gap-3">
+            <a href="tel:027771003" class="tap cta-motion flex items-center justify-between rounded-2xl bg-white px-5 py-4 font-black text-payro-navy">
+              대표전화 02-777-1003
+              <iconify-icon icon="solar:phone-calling-bold" aria-hidden="true"></iconify-icon>
+            </a>
+            <a href="mailto:payro@payro.co.kr" class="tap cta-motion flex items-center justify-between rounded-2xl border border-white/10 bg-white/[.08] px-5 py-4 font-black text-white">
+              payro@payro.co.kr
+              <iconify-icon icon="solar:letter-bold" aria-hidden="true"></iconify-icon>
+            </a>
+          </div>
+          <dl class="mt-8 grid gap-3 text-sm text-white/65">
+            <div class="flex justify-between gap-4"><dt>상담 가능 지역</dt><dd class="text-right font-bold text-white">전국 방문 상담 가능</dd></div>
+            <div class="flex justify-between gap-4"><dt>주소</dt><dd class="text-right font-bold text-white">서울시 중구 퇴계로 141-7 뉴서울빌딩 1705호</dd></div>
+            <div class="flex justify-between gap-4"><dt>사업자등록번호</dt><dd class="text-right font-bold text-white">643-88-00687</dd></div>
+          </dl>
+        </div>
+
+        <form id="leadForm" class="reveal rounded-[2rem] border border-payro-border bg-white p-6 shadow-[0_24px_70px_rgba(13,35,62,.10)] md:p-8" novalidate>
+          <div class="grid gap-5">
+            <div>
+              <label for="storeType" class="mb-2 block text-sm font-black">업종</label>
+              <select id="storeType" name="storeType" class="tap w-full rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 outline-none focus:border-payro-green">
+                <option value="">업종을 선택하세요</option>
+                <option>호텔 · 숙박</option>
+                <option>병원 · 클리닉</option>
+                <option>K뷰티 · 리테일</option>
+                <option>F&B · 레스토랑</option>
+                <option>면세점 · 백화점</option>
+                <option>팝업스토어 · 단기 매장</option>
+              </select>
+            </div>
+            <div class="grid gap-5 md:grid-cols-2">
+              <div>
+                <label for="region" class="mb-2 block text-sm font-black">지역</label>
+                <input id="region" name="region" type="text" placeholder="예: 서울 중구" class="tap w-full rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 outline-none focus:border-payro-green">
+              </div>
+              <div>
+                <label for="phone" class="mb-2 block text-sm font-black">연락처</label>
+                <input id="phone" name="phone" type="tel" placeholder="예: 010-0000-0000" class="tap w-full rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 outline-none focus:border-payro-green">
+              </div>
+            </div>
+            <div>
+              <label for="channels" class="mb-2 block text-sm font-black">필요 결제수단</label>
+              <div class="grid gap-2 sm:grid-cols-2">
+                <label class="tap flex items-center gap-3 rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 font-bold"><input type="checkbox" name="channels" value="알리페이" class="h-4 w-4 accent-[var(--accent)]"> 알리페이</label>
+                <label class="tap flex items-center gap-3 rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 font-bold"><input type="checkbox" name="channels" value="위챗페이" class="h-4 w-4 accent-[var(--accent)]"> 위챗페이</label>
+                <label class="tap flex items-center gap-3 rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 font-bold"><input type="checkbox" name="channels" value="DCC" class="h-4 w-4 accent-[var(--accent)]"> DCC</label>
+                <label class="tap flex items-center gap-3 rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 font-bold"><input type="checkbox" name="channels" value="텍스리펀드" class="h-4 w-4 accent-[var(--accent)]"> 텍스리펀드</label>
+              </div>
+            </div>
+            <div>
+              <label for="memo" class="mb-2 block text-sm font-black">상담 메모</label>
+              <textarea id="memo" name="memo" rows="4" placeholder="현재 단말기, 외국인 고객 비율, 설치 희망 일정 등을 적어주세요." class="w-full rounded-2xl border border-payro-border bg-payro-bg px-4 py-3 outline-none focus:border-payro-green"></textarea>
+            </div>
+            <div id="formStatus" class="hidden rounded-2xl border px-4 py-3 text-sm font-bold" role="status"></div>
+            <button type="submit" class="tap cta-motion inline-flex items-center justify-center gap-2 rounded-2xl bg-payro-green px-8 py-4 text-lg font-black text-white shadow-[0_24px_50px_rgba(48,160,64,.22)]">
+              상담 요청 내용 확인
+              <iconify-icon icon="solar:clipboard-check-linear" aria-hidden="true"></iconify-icon>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-payro-border bg-white px-4 py-8 sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 text-sm text-payro-muted md:flex-row md:items-center">
+      <div class="flex items-center gap-3">
+        <img src="assets/brand/payro_logo-1.png" alt="Payro" class="h-7 w-auto">
+        <span class="font-bold">(주)페이로 · Copyright © 2026 Payro. All Rights Reserved.</span>
+      </div>
+      <div class="flex flex-wrap gap-4">
+        <a href="tel:027771003" class="font-bold hover:text-payro-navy">02-777-1003</a>
+        <a href="mailto:payro@payro.co.kr" class="font-bold hover:text-payro-navy">payro@payro.co.kr</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="stickyCta" class="sticky-cta fixed inset-x-0 bottom-0 z-50 border-t border-white/30 bg-white/[.92] px-4 py-3 shadow-[0_-20px_50px_rgba(13,35,62,.14)] backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3">
+      <div class="hidden sm:block">
+        <p class="text-sm font-black text-payro-navy">외국인 결제 채널을 한 단말기로 통합하세요.</p>
+        <p class="text-xs font-semibold text-payro-muted">유선 상담부터 설치, 개시, AS까지 원스톱 지원</p>
+      </div>
+      <div class="grid flex-1 grid-cols-2 gap-2 sm:flex-none">
+        <a href="tel:027771003" class="tap cta-motion inline-flex items-center justify-center gap-2 rounded-xl border border-payro-border bg-white px-4 py-3 text-sm font-black text-payro-navy">
+          전화 상담
+        </a>
+        <a href="#contact" class="tap cta-motion inline-flex items-center justify-center gap-2 rounded-xl bg-payro-green px-4 py-3 text-sm font-black text-white">
+          문의 작성
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script>window.react = window.React;</script>
+  <script src="https://unpkg.com/lucide-react@0.468.0/dist/umd/lucide-react.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script type="text/babel">
+    (function () {
+      const { useRef } = React;
+      const { ArrowLeft, ArrowRight } = LucideReact;
+
+      const featureBlogPosts = [
+        {
+          title: "외국인 고객 결제, 알리페이·위챗페이·해외카드를 한 단말기로 받는 방법",
+          date: "2026.06.07",
+          image: "assets/generated/payromax-blog-foreign-payment.png"
+        },
+        {
+          title: "호텔·병원·뷰티 매장이 DCC와 해외카드 결제를 준비할 때 확인할 것",
+          date: "2026.06.07",
+          image: "assets/generated/payromax-blog-dcc-hospitality.png"
+        },
+        {
+          title: "상담부터 설치, 오픈 후 관리까지 페이로MAX 도입 5단계",
+          date: "2026.06.07",
+          image: "assets/generated/payromax-blog-rollout-process.png"
+        },
+        {
+          title: "POS·VAN·간편결제를 통합 단말기로 운영해야 하는 이유",
+          date: "2026.06.07",
+          image: "assets/generated/payromax-blog-integrated-terminal.png"
+        },
+        {
+          title: "관광상권 매장의 결제 이탈을 줄이는 상담 준비 체크리스트",
+          date: "2026.06.07",
+          image: "assets/generated/payromax-blog-consultation.png"
+        }
+      ];
+
+      function FeatureBlogs() {
+        const carouselRef = useRef(null);
+        const titleWords = ["페이로MAX", "결제", "인사이트"];
+
+        function scrollByCard(direction) {
+          const carousel = carouselRef.current;
+          if (!carousel) return;
+          const card = carousel.querySelector("[data-feature-card]");
+          if (!card) return;
+          const styles = window.getComputedStyle(carousel);
+          const gap = parseFloat(styles.columnGap || styles.gap || "24") || 24;
+          const distance = card.getBoundingClientRect().width + gap;
+          carousel.scrollBy({ left: direction * distance, behavior: "smooth" });
+        }
+
+        return (
+          <div className="bg-[#f3f4f4] text-[#1a1a1a]">
+            <div className="mx-auto max-w-[1400px] px-4 py-16 sm:px-6 md:px-8 lg:py-24">
+              <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
+                <div className="feature-blog-animate flex items-center gap-3 text-xs font-bold uppercase tracking-wider" style={{ animationDelay: "80ms" }}>
+                  <span className="h-2 w-2 bg-black" aria-hidden="true"></span>
+                  <span>페이로MAX 블로그</span>
+                </div>
+                <h2 className="mt-5 flex flex-wrap justify-center gap-x-4 text-4xl font-medium tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
+                  {titleWords.map((word, index) => (
+                    <span
+                      key={word}
+                      className="feature-blog-animate inline-block"
+                      style={{ animationDelay: `${240 + index * 120}ms` }}
+                    >
+                      {word}
+                    </span>
+                  ))}
+                </h2>
+              </div>
+
+              <div
+                ref={carouselRef}
+                className="feature-blog-scrollbar feature-blog-animate mt-12 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 sm:mt-16"
+                style={{ animationDelay: "720ms" }}
+                aria-label="페이로MAX 블로그 캐러셀"
+              >
+                {featureBlogPosts.map((post) => (
+                  <article
+                    key={post.title}
+                    data-feature-card
+                    className="group w-[85vw] flex-none snap-center rounded-[2rem] bg-white p-4 transition-colors duration-500 hover:bg-[#f3de58] sm:w-[400px] sm:snap-start lg:w-[450px]"
+                  >
+                    <div className="mb-6 aspect-[4/3] overflow-hidden rounded-2xl bg-gray-100">
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="flex min-h-[220px] flex-col px-1 pb-2">
+                      <p className="mb-3 text-sm font-medium text-gray-500">{post.date}</p>
+                      <h3 className="feature-blog-line-clamp text-2xl font-medium leading-tight tracking-tight">{post.title}</h3>
+                      <a
+                        href="#contact"
+                        className="mt-auto w-max border-b border-black pb-1 pt-8 text-sm font-bold uppercase tracking-wide transition-[border-width] duration-200 hover:border-b-2"
+                      >
+                        자세히 보기
+                      </a>
+                    </div>
+                  </article>
+                ))}
+              </div>
+
+              <div className="feature-blog-animate mt-8 flex justify-center gap-4" style={{ animationDelay: "860ms" }}>
+                <button
+                  type="button"
+                  onClick={() => scrollByCard(-1)}
+                  className="flex h-14 w-14 items-center justify-center rounded-full bg-[#1c1c1c] text-[#f3de58] transition-colors hover:bg-black"
+                  aria-label="이전 블로그"
+                >
+                  <ArrowLeft size={24} strokeWidth={2} />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollByCard(1)}
+                  className="flex h-14 w-14 items-center justify-center rounded-full bg-[#1c1c1c] text-[#f3de58] transition-colors hover:bg-black"
+                  aria-label="다음 블로그"
+                >
+                  <ArrowRight size={24} strokeWidth={2} />
+                </button>
+              </div>
+            </div>
+          </div>
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById("feature-blogs-root")).render(<FeatureBlogs />);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14 });
+      reveals.forEach(function (el) { observer.observe(el); });
+
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.industry-tab'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.tab-panel'));
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var target = tab.getAttribute('data-tab');
+          tabs.forEach(function (item) {
+            var selected = item === tab;
+            item.classList.toggle('active-tab', selected);
+            item.classList.toggle('bg-white', !selected);
+            item.classList.toggle('text-payro-muted', !selected);
+            item.setAttribute('aria-selected', selected ? 'true' : 'false');
+          });
+          panels.forEach(function (panel) {
+            panel.hidden = panel.getAttribute('data-panel') !== target;
+          });
+        });
+      });
+
+      Array.prototype.slice.call(document.querySelectorAll('.faq-button')).forEach(function (button) {
+        button.addEventListener('click', function () {
+          var answer = button.parentElement.querySelector('.faq-answer');
+          var isOpen = button.getAttribute('aria-expanded') === 'true';
+          button.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          answer.hidden = isOpen;
+        });
+      });
+
+      var sticky = document.getElementById('stickyCta');
+      var hero = document.querySelector('section');
+      var contact = document.getElementById('contact');
+      var heroPassed = false;
+      var contactVisible = false;
+      function paintSticky() {
+        sticky.classList.toggle('is-visible', heroPassed && !contactVisible);
+      }
+      var heroObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          heroPassed = !entry.isIntersecting;
+          paintSticky();
+        });
+      }, { threshold: 0.04 });
+      var stickyObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          contactVisible = entry.isIntersecting;
+          paintSticky();
+        });
+      }, { threshold: 0.1 });
+      heroObserver.observe(hero);
+      stickyObserver.observe(contact);
+
+      var form = document.getElementById('leadForm');
+      var status = document.getElementById('formStatus');
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var storeType = form.storeType.value.trim();
+        var region = form.region.value.trim();
+        var phone = form.phone.value.trim();
+        var checked = Array.prototype.slice.call(form.querySelectorAll('input[name="channels"]:checked')).map(function (item) { return item.value; });
+        status.classList.remove('hidden', 'border-red-200', 'bg-red-50', 'text-red-700', 'border-green-200', 'bg-green-50', 'text-green-800');
+        if (!storeType || !region || !phone || checked.length === 0) {
+          status.classList.add('border-red-200', 'bg-red-50', 'text-red-700');
+          status.textContent = '업종, 지역, 연락처, 필요 결제수단을 입력하면 상담 요청 내용을 확인할 수 있습니다.';
+          return;
+        }
+        status.classList.add('border-green-200', 'bg-green-50', 'text-green-800');
+        status.textContent = storeType + ' / ' + region + ' / ' + checked.join(', ') + ' 기준으로 상담 요청 내용이 준비되었습니다. 전화 02-777-1003 또는 이메일 payro@payro.co.kr로 전달하세요.';
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var inquiries = [
+        ['08.11 14:24','신규 설치','강남 피부관리샵 외국인 결제 단말기 견적','접수완료'],
+        ['08.11 14:16','교체 상담','교대 OO데이터센터 해외카드 결제 환경 교체','진행대기'],
+        ['08.11 14:08','채널 추가','명동 뷰티숍 알리페이·위챗페이 추가 문의','접수완료'],
+        ['08.11 13:55','신규 설치','해운대 호텔 프런트 DCC 도입 상담','진행대기'],
+        ['08.11 13:42','교체 상담','인천공항 인근 리테일 매장 통합 단말기','접수완료'],
+        ['08.11 13:31','채널 추가','강남 OO산업 해외카드 결제 채널 추가','진행대기'],
+        ['08.11 13:19','신규 설치','종로 한복 대여점 외국인 QR 결제 도입','접수완료'],
+        ['08.11 13:02','교체 상담','여의도 클리닉 결제기기 통합 운영 문의','진행대기'],
+        ['08.11 12:48','신규 설치','부산 면세품 매장 텍스리펀드 연동 상담','접수완료'],
+        ['08.11 12:33','채널 추가','홍대 편집숍 DCC 결제 채널 추가','진행대기'],
+        ['08.11 12:17','신규 설치','제주 리조트 해외카드 결제 단말기 설치','접수완료'],
+        ['08.11 11:58','교체 상담','성수 카페 기존 단말기 교체 상담','진행대기'],
+        ['08.11 11:46','채널 추가','잠실 백화점 매장 알리페이 추가','접수완료'],
+        ['08.11 11:31','신규 설치','대구 의료관광 클리닉 통합 결제 설치','진행대기'],
+        ['08.11 11:15','교체 상담','광화문 기념품 숍 결제 흐름 개선 상담','접수완료'],
+        ['08.11 10:56','신규 설치','강릉 호텔 DCC 포함 단말기 견적','진행대기'],
+        ['08.11 10:39','채널 추가','을지로 식당 위챗페이 결제 추가','접수완료'],
+        ['08.11 10:18','교체 상담','판교 쇼룸 해외고객 결제기기 교체','진행대기'],
+        ['08.11 09:52','신규 설치','전주 한옥마을 매장 외국인 결제 상담','접수완료'],
+        ['08.11 09:37','채널 추가','용산 전자상가 해외카드 채널 신청','진행대기']
+      ];
+      var reviews = [
+        ['5.0','신규 통합 설치','알리페이와 해외카드 결제를 한 흐름으로 안내할 수 있어 직원 응대가 한결 간결해졌습니다.','김OO'],
+        ['5.0','DCC 채널 추가','해외카드 고객이 결제 금액을 확인하는 과정이 정리되어 현장 안내가 편해졌습니다.','박OO'],
+        ['5.0','기존 단말기 교체','여러 기기 사이를 오가던 결제 순서가 줄어들어 계산대가 훨씬 깔끔해졌습니다.','이OO'],
+        ['5.0','호텔 프런트 설치','체크인 시간에 필요한 결제수단을 빠르게 안내할 수 있어 운영이 안정적입니다.','최OO'],
+        ['5.0','텍스리펀드 연계','관광객 응대가 많은 날에도 직원이 같은 화면에서 절차를 확인할 수 있었습니다.','정OO'],
+        ['5.0','POS·VAN 통합','기존 운영 방식에 맞춰 필요한 결제 채널을 함께 검토해 준 점이 좋았습니다.','송OO'],
+        ['5.0','단기 매장 설치','팝업 운영 일정에 맞춰 설치와 테스트 순서를 조율할 수 있었습니다.','윤OO'],
+        ['5.0','해외카드 채널 추가','카드 결제와 QR 결제를 함께 안내할 수 있어 고객 대기 시간을 줄이는 데 도움이 됐습니다.','장OO'],
+        ['5.0','클리닉 맞춤 설치','방문 고객 동선에 맞춰 단말기 위치와 결제 흐름을 설명받아 이해하기 쉬웠습니다.','한OO'],
+        ['5.0','리테일 매장 교체','바쁜 시간에도 어느 채널로 결제되는지 확인하기가 전보다 편해졌습니다.','오OO'],
+        ['5.0','결제수단 확장','외국인 고객 비중에 맞춰 필요한 기능을 골라 상담받을 수 있었습니다.','신OO'],
+        ['5.0','전국 설치 상담','현장 확인부터 설치 이후 문의까지 담당자가 명확해서 진행 상황을 알기 좋았습니다.','문OO']
+      ];
+      var howto = [
+        ['01','매장 환경 정리','업종, 매장 수, 현재 단말기와 설치 희망 지역을 정리합니다.'],
+        ['02','고객 결제수단 확인','해외카드, 알리페이, 위챗페이, DCC 등 필요한 채널을 확인합니다.'],
+        ['03','상담 요청','매장 상황과 연락처를 남기고 맞춤 상담을 요청합니다.'],
+        ['04','설치 일정 협의','현장 환경 확인 후 설치 및 테스트 일정을 조율합니다.'],
+        ['05','개시 후 관리','직원 안내와 결제 테스트를 마친 뒤 운영 지원을 받습니다.']
+      ];
+      var cases = [
+        ['강남 OO산업','여러 결제기기를 오가느라 승인 확인이 늦었지만, 필요한 해외카드·QR 채널을 하나의 단말기 흐름으로 정리했습니다.','assets/generated/payromax-case-retail-terminal.png','리테일 매장에서 결제 단말기를 사용하는 장면'],
+        ['교대 OO데이터센터','방문 고객 결제수단이 제각각이라 안내가 길었지만, 해외카드 결제 흐름을 표준화해 프런트 응대를 단순하게 만들었습니다.','assets/generated/payromax-solution-terminal.png','통합 결제 단말기 솔루션 이미지'],
+        ['명동 OO뷰티','알리페이와 위챗페이 문의를 따로 처리하던 방식에서 벗어나, QR 결제를 한 자리에서 안내할 수 있게 했습니다.','assets/generated/payromax-blog-foreign-payment.png','외국인 고객 결제 지원 이미지'],
+        ['해운대 OO호텔','체크인 때 DCC 설명과 카드 결제가 분리되어 혼선이 있었지만, 프런트 결제 흐름을 함께 준비했습니다.','assets/generated/payromax-blog-dcc-hospitality.png','호텔 결제 지원 이미지'],
+        ['성수 OO편집숍','기존 단말기와 결제 채널이 나뉘어 있어 교육이 번거로웠지만, 직원이 한 흐름으로 익힐 수 있게 구성했습니다.','assets/generated/payromax-compare-integrated.png','통합 결제 단말기 비교 이미지'],
+        ['종로 OO문화상점','외국인 관광객이 몰리는 시간에 결제 대기가 길었지만, 필요한 QR 결제 채널을 추가해 안내 단계를 줄였습니다.','assets/generated/payromax-industry-usecases.png','관광 상권 결제 활용 이미지'],
+        ['제주 OO리조트','객실 고객의 해외카드 결제 문의가 반복됐지만, 설치 전 채널을 확인해 프런트 운영 기준을 마련했습니다.','assets/generated/payromax-contact-consulting.png','결제 솔루션 상담 이미지'],
+        ['대구 OO클리닉','진료 후 결제 단계에서 해외 고객 안내가 어려웠지만, 방문 동선에 맞춰 단말기와 직원 안내를 정리했습니다.','assets/generated/payromax-reviews-success.png','매장 운영자가 결제 단말기를 확인하는 이미지'],
+        ['부산 OO면세상점','텍스리펀드와 결제 확인을 따로 안내하던 과정에서, 현장 상담을 통해 필요한 운영 순서를 명확히 했습니다.','assets/generated/payromax-process-installation.png','결제 단말기 설치 과정 이미지']
+      ];
+      var stream = document.getElementById('quoteStream');
+      var reviewGrid = document.getElementById('reviewGrid');
+      var howtoSteps = document.getElementById('howtoSteps');
+      var caseGrid = document.getElementById('caseGrid');
+      var quotePause = document.getElementById('quotePause');
+      var quotePlay = document.getElementById('quotePlay');
+      var current = 0;
+      var paused = false;
+      var timer;
+      function escapeHtml(text) { return String(text).replace(/[&<>'"]/g, function (char) { return ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' })[char]; }); }
+      function statusMarkup(status) {
+        var complete = status === '접수완료';
+        return '<span class="inline-flex items-center justify-end gap-1.5 whitespace-nowrap text-xs font-black ' + (complete ? 'text-payro-green' : 'text-payro-blue') + '"><iconify-icon icon="' + (complete ? 'solar:check-circle-bold' : 'solar:clock-circle-linear') + '" aria-hidden="true"></iconify-icon>' + status + '</span>';
+      }
+      function renderInquiries() {
+        if (!stream) return;
+        stream.innerHTML = Array.from({ length: 11 }, function (_, offset) {
+          var item = inquiries[(current + offset) % inquiries.length];
+          return '<div class="quote-row grid grid-cols-[92px_86px_minmax(0,1fr)_88px] items-center gap-3 border-b border-payro-border/70 px-3 py-2 sm:grid-cols-[118px_102px_minmax(0,1fr)_100px]" data-od-id="quote-row-' + ((current + offset) % inquiries.length + 1) + '"><span class="text-xs font-semibold text-payro-muted">' + item[0] + '</span><span class="text-xs font-bold text-payro-navy">' + item[1] + '</span><span class="truncate text-sm font-bold text-payro-fg" title="' + escapeHtml(item[2]) + '">' + item[2] + '</span>' + statusMarkup(item[3]) + '</div>';
+        }).join('');
+      }
+      function rotateInquiries() {
+        if (paused || !stream || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var row = stream.firstElementChild;
+        if (!row) return;
+        stream.style.transform = 'translateY(-' + row.getBoundingClientRect().height + 'px)';
+        window.setTimeout(function () {
+          current = (current + 1) % inquiries.length;
+          stream.style.transition = 'none';
+          stream.style.transform = 'translateY(0)';
+          renderInquiries();
+          window.requestAnimationFrame(function () { stream.style.transition = ''; });
+        }, 470);
+      }
+      function startTicker() { window.clearInterval(timer); if (!paused) timer = window.setInterval(rotateInquiries, 1200); }
+      function setPaused(value) {
+        paused = value;
+        quotePause.setAttribute('aria-pressed', value ? 'true' : 'false');
+        quotePlay.setAttribute('aria-pressed', value ? 'false' : 'true');
+        quotePause.classList.toggle('bg-payro-green', value);
+        quotePause.classList.toggle('text-white', value);
+        quotePlay.classList.toggle('bg-payro-green', !value);
+        quotePlay.classList.toggle('text-white', !value);
+        startTicker();
+      }
+      function renderReviews() {
+        if (!reviewGrid) return;
+        reviewGrid.innerHTML = reviews.map(function (review, index) {
+          return '<article class="rounded-[1.5rem] border border-payro-border bg-white p-5 shadow-sm" data-od-id="review-card-' + (index + 1) + '"><div class="flex items-center justify-between gap-3"><span class="review-stars text-sm" aria-label="별점 ' + review[0] + '점">★★★★★</span><span class="rounded-full bg-payro-bg px-2.5 py-1 text-xs font-black text-payro-muted">' + review[1] + '</span></div><p class="mt-4 text-sm font-semibold leading-relaxed text-payro-fg">“' + review[2] + '”</p><p class="mt-4 text-xs font-black text-payro-muted">담당자 ' + review[3] + '</p></article>';
+        }).join('');
+      }
+      function renderHowto() {
+        if (!howtoSteps) return;
+        howtoSteps.innerHTML = howto.map(function (step, index) {
+          return '<li class="howto-step relative rounded-2xl bg-white p-5" data-od-id="howto-step-' + (index + 1) + '"><span class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-payro-navy font-mono text-sm font-black text-white">' + step[0] + '</span><h3 class="mt-5 text-lg font-black">' + step[1] + '</h3><p class="mt-3 text-sm leading-relaxed text-payro-muted">' + step[2] + '</p></li>';
+        }).join('');
+      }
+      function renderCases() {
+        if (!caseGrid) return;
+        caseGrid.innerHTML = cases.map(function (item, index) {
+          return '<article class="case-card overflow-hidden rounded-[1.75rem] border border-payro-border bg-white" data-od-id="success-case-' + (index + 1) + '"><div class="aspect-[4/3] overflow-hidden bg-payro-bg"><img src="' + item[2] + '" alt="' + item[3] + '" loading="lazy" class="h-full w-full object-cover"></div><div class="p-6"><p class="text-sm font-black text-payro-green">' + item[0] + '</p><p class="mt-3 text-sm font-semibold leading-relaxed text-payro-muted">' + item[1] + '</p></div></article>';
+        }).join('');
+      }
+      renderInquiries(); renderReviews(); renderHowto(); renderCases(); setPaused(false);
+      quotePause.addEventListener('click', function () { setPaused(true); });
+      quotePlay.addEventListener('click', function () { setPaused(false); });
+      var quickQuoteForm = document.getElementById('quickQuoteForm');
+      var quickQuoteStatus = document.getElementById('quickQuoteStatus');
+      quickQuoteForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var company = quickQuoteForm.company.value.trim();
+        var inquiryType = quickQuoteForm.inquiryType.value;
+        var phone = quickQuoteForm.phone.value.trim();
+        var consent = quickQuoteForm.consent.checked;
+        quickQuoteStatus.className = 'rounded-xl border px-4 py-3 text-sm font-bold';
+        if (!company || !inquiryType || !phone || !consent) {
+          quickQuoteStatus.classList.add('border-red-300', 'bg-red-50', 'text-red-700');
+          quickQuoteStatus.textContent = '업체명, 문의 유형, 연락처와 개인정보 수집 동의를 모두 확인해 주세요.';
+          return;
+        }
+        quickQuoteStatus.classList.add('border-green-200', 'bg-green-50', 'text-green-800');
+        quickQuoteStatus.textContent = company + ' / ' + inquiryType + ' 기준으로 접수 내용을 준비했습니다. 담당자가 연락처로 상담을 안내합니다.';
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var replacements = [
+        ['페이로MAX', '법무법인 호경'], ['페이로 (PAYRO)', '법무법인 호경'], ['PAYRO MAX', 'HOKYUNG LAW'], ['Payro', 'HOKYUNG LAW'], ['payro', 'hokyunglaw'],
+        ['외국인 결제', '법률 상담'], ['외국인 매출', '의뢰인의 권리'], ['결제 단말기', '법률 대응'], ['결제수단', '사건 유형'], ['결제 채널', '법률 분야'], ['단말기', '법률 대응'],
+        ['알리페이', '형사 사건'], ['위챗페이', '민사·행정'], ['DCC', '상속·증여·조세'], ['텍스리펀드', '부동산·회생·파산'], ['수기결제', '이혼·상간'], ['해외카드', '사건 초기 대응'],
+        ['가맹점', '의뢰인'], ['매장', '사건'], ['설치', '선임'], ['도입', '상담'], ['운영', '대응'], ['AS', '사후 관리'], ['업종', '사건 분야'],
+        ['02-777-1003', '1533-1198'], ['027771003', '15331198'], ['payro@payro.co.kr', 'contact@hokyunglaw.com'], ['서울시 중구 퇴계로 141-7 뉴서울빌딩 1705호', '서울특별시 강동구 천호옛길 29, 301호, 401호'],
+        ['(주)페이로', '법무법인 호경'], ['외국인 고객', '의뢰인'], ['매장 운영자', '의뢰인']
+      ];
+      function swap(value) { return replacements.reduce(function (out, pair) { return out.split(pair[0]).join(pair[1]); }, value); }
+      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      var node; while (node = walker.nextNode()) { if (node.parentElement && !['SCRIPT','STYLE'].includes(node.parentElement.tagName)) node.nodeValue = swap(node.nodeValue); }
+      document.querySelectorAll('[alt],[aria-label],[title],input[placeholder],textarea[placeholder]').forEach(function (el) {
+        ['alt','aria-label','title','placeholder'].forEach(function (attr) { if (el.hasAttribute(attr)) el.setAttribute(attr, swap(el.getAttribute(attr))); });
+      });
+      var logo = document.querySelector('header img');
+      if (logo) { logo.style.display = 'none'; var lockup = document.createElement('span'); lockup.className = 'text-lg font-black tracking-tight text-payro-navy'; lockup.textContent = '법무법인 호경'; logo.parentElement.prepend(lockup); }
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (a) { a.href = 'tel:15331198'; });
+      document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) { a.href = 'mailto:contact@hokyunglaw.com'; });
+    })();
+  </script>
+</body>
+</html>
