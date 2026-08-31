@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "assets/brand/payro-home.html",
+  "entry": "assets/brand/payro-home.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-08-21T14:51:25.710Z",
+  "updatedAt": "2026-08-21T14:51:25.710Z",
+  "metadata": {
+    "inferred": true
+  }
+}
